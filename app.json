@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "EventWise",
+    "slug": "eventwise-budget-event-planner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/app-logo.png",
+    "scheme": "eventwise",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/app-logo.png"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F766E",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.shaluka.eventwise"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/app-logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F8FAFC",
+          "image": "./assets/app-logo.png",
+          "imageWidth": 130
+        }
+      ],
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "EventWise uses your photo library to attach expense receipts and profile pictures.",
+          "cameraPermission": "EventWise uses your camera to capture expense receipts and profile pictures.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
